@@ -15,7 +15,7 @@ Gem::Specification.new do |s|
 
   s.add_runtime_dependency 'rugged', '~> 1.5'
   s.add_runtime_dependency 'mime-types', '~> 3.4'
-  s.add_development_dependency 'rspec', "3.4.0"
+  s.add_development_dependency 'rspec', "3.13.2"
 
   s.files         = Dir['lib/**/*.rb'] + ["README.md", "Gemfile"]
   s.require_paths = ["lib"]
